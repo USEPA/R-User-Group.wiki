@@ -1,0 +1,1 @@
+I (Mike Messner) am using this page to describe the R project that I'll describe in our September workshop. This is a hobby (not EPA) project in which I write code to control my CNC machine.  
